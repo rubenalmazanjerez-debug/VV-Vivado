@@ -1,0 +1,7 @@
+Running: xsim.dir/TB_REG_4_PIPO_behav/xsimk.exe -simmode gui -wdb TB_REG_4_PIPO_behav.wdb -simrunnum 0 -socket 56169
+Design successfully loaded
+Design Loading Memory Usage: 10964 KB (Peak: 10964 KB)
+Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 11792 KB (Peak: 11792 KB)
+Simulation CPU Usage: 30 ms
