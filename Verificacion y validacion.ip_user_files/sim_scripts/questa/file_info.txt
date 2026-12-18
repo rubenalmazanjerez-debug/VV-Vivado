@@ -1,7 +1,0 @@
-xpm_cdc.sv,systemverilog,xpm,../../../../../../../AMDDesignTools/2025.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv,incdir="../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef"
-xpm_memory.sv,systemverilog,xpm,../../../../../../../AMDDesignTools/2025.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv,incdir="../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef"
-xpm_VCOMP.vhd,vhdl,xpm,../../../../../../../AMDDesignTools/2025.2/Vivado/data/ip/xpm/xpm_VCOMP.vhd,incdir="../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef"
-D_FF.vhd,vhdl,xil_defaultlib,../../../../../Verificacion y validacion/Verificacion y validacion.srcs/sources_1/new/D_FF.vhd,incdir="../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef"
-REG_4_PIPO.vhd,vhdl,xil_defaultlib,../../../../../Verificacion y validacion/Verificacion y validacion.srcs/sources_1/new/REG_4_PIPO.vhd,incdir="../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef"
-TB_REG_4_PIPO.vhd,vhdl,xil_defaultlib,../../../../../Verificacion y validacion/Verificacion y validacion.srcs/sim_1/new/TB_REG_4_PIPO.vhd,incdir="../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef"
-glbl.v,Verilog,xil_defaultlib,glbl.v
