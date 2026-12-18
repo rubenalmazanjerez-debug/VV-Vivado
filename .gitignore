@@ -1,0 +1,14 @@
+# Carpetas generadas por Vivado
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# Archivos temporales / logs
+*.jou
+*.log
+*.str
+*.tmp
+*.bak
